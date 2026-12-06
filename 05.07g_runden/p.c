@@ -1,9 +1,9 @@
 #include <stdio.h>
 
-// Hier Funktion "runden" implementieren
-
-
-
+double runden (double N)// Hier Funktion "runden" implementieren
+{
+	return (int) (N+0.5);
+}
 
 
 int main()
