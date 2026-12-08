@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-// Geben Sie hier die Definition der Funktion f an
+// Geben Sie hier die Definition der Funktion times2 an
 
 
 
