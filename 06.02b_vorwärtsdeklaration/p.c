@@ -1,8 +1,8 @@
 #include <stdio.h>
 
-// Hier Vorwärts-Deklaration einfügen
-
-
+int wert_verdoppeln(int);// Hier Vorwärts-Deklaration einfügen
+int wert_verdoppeln(int);
+// Macht keinen Unterschied, nur zweimal die gleiche Definition
 int main()
 {
 	int wert = 5;

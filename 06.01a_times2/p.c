@@ -1,9 +1,9 @@
 #include <stdio.h>
 
-// Geben Sie hier die Definition der Funktion times2 an
-
-
-
+double times2(double d)// Geben Sie hier die Definition der Funktion times2 an
+{
+	return 2*d;
+}
 
 
 int main()
@@ -14,8 +14,8 @@ int main()
 	// übergeben sie ihr Variable d als Parameter.
 	// Der Rückgabewert der Funktion soll in
 	// Variable d2 abgespeichert werden.
-
-
+	
+	d2=times2(d);
 
 	printf("d2: %.2f\n",  d2);
 }

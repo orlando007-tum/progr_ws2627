@@ -1,19 +1,26 @@
 #include <stdio.h>
-
 // Makro wert_verdoppeln(x) mit _Generic-Ausdruck
+#define wert_verdoppeln(x) _Generic ((x),							\
+									int: wert_verdoppeln_int, 		\
+									double: wert_verdoppeln_double	\
+									) (x)
 
 
 
 
+int wert_verdoppeln_int(int a)// Funktion zum Verdoppeln von Integer-Werten
+{
+	return a * 2;
+}
 
-// Funktion zum Verdoppeln von Integer-Werten
 
 
 
-
-
-// Funktion zum Verdoppeln von Double-Werten
-
+double wert_verdoppeln_double(double a)// Funktion zum Verdoppeln von Double-Werten
+{
+	
+	return 2 * a ;
+}
 
 
 
