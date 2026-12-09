@@ -2,7 +2,8 @@
 
 int main()
 {
-
+	int a = 123;
+	int *b = &a;
 
 
 	printf(" a: %d\n",  a);
