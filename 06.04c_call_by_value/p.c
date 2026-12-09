@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// Wert von a in Main ist 1
 void f(int a)
 {
 	a = 2;
