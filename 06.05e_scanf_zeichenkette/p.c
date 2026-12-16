@@ -6,7 +6,7 @@ int main()
 
 	printf("Zeichenkette: ");
 
-	// hier Zeichenkette in s einlesen
+	scanf("%19s", s);// hier Zeichenkette in s einlesen
 
 
 	printf("Zeichenkette: %s\n", s);

@@ -1,4 +1,4 @@
-#include <stdio.h>
+run#include <stdio.h>
 
 int main()
 {

@@ -8,6 +8,8 @@
 
 
 
+									
+
 int wert_verdoppeln_int(int a)// Funktion zum Verdoppeln von Integer-Werten
 {
 	return a * 2;
